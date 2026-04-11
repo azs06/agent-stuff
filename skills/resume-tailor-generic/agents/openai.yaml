@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Tailor Generic"
+  short_description: "Tailor resumes in any workspace"
+  default_prompt: "Use $resume-tailor-generic to tailor my resume for a Senior Backend Engineer role."
