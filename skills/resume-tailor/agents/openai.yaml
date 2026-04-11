@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Tailor"
+  short_description: "Tailor resume variants by role"
+  default_prompt: "Use $resume-tailor to create a tailored resume for Senior Frontend Engineer."
